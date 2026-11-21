@@ -1,5 +1,7 @@
 # Bankbook Tool
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Bank transactions ledger (deposits/withdrawals) with a running balance and a cleared/uncleared flag per entry, so you can reconcile against the bank statement.
 
 ## Run
